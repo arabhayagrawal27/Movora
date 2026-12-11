@@ -30,13 +30,13 @@ A movie recommendation system that suggests similar movies using Machine Learnin
 ## 📸 Screenshots
 
 ### Homepage
-![Movora Homepage](screenshots/homepage.png)
+![Movora Homepage](Screenshots/homepage.png)
 
 ### Overview
-![Movora Overview](screenshots/overview.png)
+![Movora Overview](Screenshots/overview.png)
 
 ### Recommendations
-![Movora Recommendations](screenshots/recommendation.png)
+![Movora Recommendations](Screenshots/recommendation.png)
 
 
 ## 🚀 Installation
