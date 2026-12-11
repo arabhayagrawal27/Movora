@@ -80,6 +80,18 @@ A movie recommendation system that suggests similar movies using Machine Learnin
     ├── Movie-recommendation.ipynb
     └── requirements.txt
 
+
+
+##  Dataset & Credits
+
+* Dataset: [TMDB 5000 Movie Dataset](https://www.kaggle.com/datasets/tmdb/tmdb-movie-metadata) on Kaggle (`tmdb_5000_movies.csv` and `tmdb_5000_credits.csv`).
+* Movie posters and metadata lookup powered by the [TMDB API](https://www.themoviedb.org/). This product uses the TMDB API but is not endorsed or certified by TMDB.
+
+
+
+
+
+
 ## 🎬 Developed By
 
 * [Arabhay Agrawal](https://github.com/arbhayagrawal27)
